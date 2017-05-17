@@ -14,7 +14,7 @@
 * Statuses
 * Timelines
 
-## Entities##
+## Entities ##
 
 * Account
 * Application
