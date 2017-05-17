@@ -1,4 +1,4 @@
 ### [Home](https://github.com/HPI-SWA-Teaching/SWT17-Project-15/wiki)
 
-# Getting started 
+## Getting started 
 [Mastodon API Overview](https://github.com/HPI-SWA-Teaching/SWT17-Project-15/wiki/Mastodon-API---Overview)
