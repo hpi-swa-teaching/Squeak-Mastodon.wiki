@@ -1,16 +1,16 @@
 This page covers manual integration tests for the features being implemented by Group 09
 
 # Mentions
-## Mention someone in a toot
+## TC1: Mention someone in a toot
 **Preconditions:**
 - two people are registered and signed in on the same mastodon server
 
 **Steps:**
 1. Mention the other person in a toot
  a. P1 navigates to the "New-Toot" page\
- b. P1 writes a new toot and mentions P2 with "@<p2-username>"\>
+ b. P1 writes a new toot and mentions P2 with > @<p2-username>
  
- Expected behaviour:\
+ Expected behaviour:
  - the Mastodon client displays the "New-Toot" page correctly
  - after sending the toot, a success message is being displayed shortly, indicating that the toot got sent successfully
  - the "New-Toot" page is ready for writing the next toot
