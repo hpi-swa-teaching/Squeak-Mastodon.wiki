@@ -8,7 +8,7 @@ This page covers manual integration tests for the features being implemented by 
 **Steps:**
 1. Mention the other person in a toot
  a. P1 navigates to the "New-Toot" page\
- b. P1 writes a new toot and mentions P2 with > @<p2-username>
+ b. P1 writes a new toot and mentions P2 with `@<p2-username>`
  
  Expected behaviour:
  - the Mastodon client displays the "New-Toot" page correctly
