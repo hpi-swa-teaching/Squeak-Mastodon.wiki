@@ -142,8 +142,52 @@ Expected behaviour:
  - You can find no according text file under `<squeak-root-path>/Contents/Resources/replyTemplates/<username>/`
 
 ## TC8: Edit a reply template
+**Preconditions**
+- a user is already registered and signed in on the mastodon instance
+- the user has stored a reply-template
+
+**Steps**
+1. View the existing template
+ a. Navigate to the Reply-template management page
+ b. Click on the "Edit Reply-Template" button
+
+Expected behaviour:
+ - After clicking on the button, a dialogue window pops up, showing the title of the existing template (covered in a clickable button)
+
+2. Load the template into the page
+ a. Click on the title-button of the existing template
+ 
+Expected behaviour:
+ - the title and content of the template is being loaded into the correct fields of the main page
+
+3. Edit the template
+ a. Edit the content of the template
+ b. Save your changes
+
+Expected behaviour:
+ - a success message is being shown, indicating that the template got edited successfully
+ - the template is being saved correctly on `<squeak-root-path>/Contents/Resources/replyTemplates/<username>/<template-title>.txt`
 
 ## TC9: Delete a reply template
+
+**Preconditions**
+- a user is already registered and signed in on the mastodon instance
+- the user has stored a reply-template
+
+**Steps**
+1. View the existing template
+ a. Navigate to the Reply-template management page
+ b. Click on the "Delete Reply-Template" button
+
+Expected behaviour:
+ - After clicking on the button, a dialogue window pops up, showing the title of the existing template (covered in a clickable button)
+
+2. Load the template into the page
+ a. Click on the title-button of the existing template
+ 
+Expected behaviour:
+ - a success message is being shown, indicating that the template got deleted successfully
+ - the according template file is not being saved anymore on `<squeak-root-path>/Contents/Resources/replyTemplates/<username>/`
 
 # Replying to mentions
 ## TC10: Reply to a mention with a custom written answer
