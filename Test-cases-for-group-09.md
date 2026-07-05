@@ -24,6 +24,25 @@ Expected behaviour
 # Archive mentions
 ## TC2: Archive a post you got mentioned in manually
 
+**Preconditions**
+- you are registered and signed in on the Mastodon instance
+- at least one toot does exist which mentions you
+
+**Steps**
+1. Mentions-Timeline
+ a. Navigate to the Mentions-Timeline
+ 
+ Expected behaviour:
+ - the toot that mentions you, is being shown correctly
+ - at the top of the page you have the chance to reach the Archive-Timeline
+
+2. Archive the toot
+ a. Click on the Archive-Button of the mention
+ 
+ Expected behaviour:
+ - the toot is being removed from the view
+ - when navigating to the Archive-Timeline iwth the button above, you find the toot again
+
 
 # Reply-template management
 ## TC3: Write a new reply template (happy path)
