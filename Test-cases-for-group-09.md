@@ -210,14 +210,148 @@ Expected behaviour:
 
 # Replying to mentions
 ## TC10: Reply to a mention with a custom written answer
+**Preconditions**
+- you are being registered and signed in on the mastodon server
+- at least one toot exists, that mentioned you
 
-## TC11: Reply to a mention with a reply template
+**Steps**
+1. Mentions-Timeline
+ a. Navigate to the Mentions-Timeline
+
+Expected behaviour:
+ - you find the toot that mentioned you
+
+2. Reply to the toot
+ a. Click on the reply button of the mentioning toot
+ b. Write an answer on the newly displayed page
+
+Expected behaviour:
+ - after clicking on the button you see a new page, offering you to answer the toot
+ - after writing the toot and saving that text, you are being informed about the successful reply
+ - the reply is correctly being sent
 
 # Scheduled toots
-## TC12: Write a new scheduled toot (happy path)
+## TC11: Write a new scheduled toot (happy path)
+**Preconditions**
+- you are registered and signed in on the mastodon instance
 
-## TC13: Write a scheduled toot less than 5 minutes in the future
+**Steps**
+1. New-Toot page
+ a. Navigate to the New-Toot page of the client
+ b. Open the Schedule feature
+
+Expected behaviour
+ - the site offers the extension of the page for sending scheduled toots
+ - the datepicker is correctly being shown
+ - a new button appears offering to schedule a new toot
+
+2. Schedule a toot
+ a. Write the toot message
+ b. Schedule the toot to a time more than 5 minutes into the future
+
+Expected behaviour:
+ - the message is correctly scheduled (to be verified over the home timeline)
+ - the page offers the entering of the next message
+
+## TC12: Write a scheduled toot less than 5 minutes in the future
+**Preconditions**
+- you are registered and signed in on the mastodon instance
+
+**Steps**
+1. New-Toot page
+ a. Navigate to the New-Toot page of the client
+ b. Open the Schedule feature
+
+Expected behaviour
+ - the site offers the extension of the page for sending scheduled toots
+ - the datepicker is correctly being shown
+ - a new button appears offering to schedule a new toot
+
+2. Schedule a toot
+ a. Write the toot message
+ b. Schedule the toot to a time less equal 5 minutes into the future
+
+Expected behaviour:
+ - the message is not sent
+ - an error message appears, informing you to select a larger schedule time
+
+## TC13: Reschedule a planned toot
+**Preconditions**
+- you are registered and signed in on the matsodon instance
+- at least one toot is already scheduled
+
+**Steps**
+1. Home Timeline
+ a. Navigate to the Home Timeline
+
+Expected behaviour:
+ - the scheduled toot can be seen there
+
+2. Reschedule the toot
+ a. Click on the Reschedule-button
+ b. Choose a new valid time in the dialogue window
+ c. Save your choice
+
+Expected behaviour:
+ - the toot is correctly rescheduled
+ - a success message is being shown
+
+## TC14: Reply to a mention with a reply template
+- you are being registered and signed in on the mastodon server
+- at least one toot exists, that mentioned you
+- at least one reply-template exists
+
+**Steps**
+1. Mentions-Timeline
+ a. Navigate to the Mentions-Timeline
+
+Expected behaviour:
+ - you find the toot that mentioned you
+
+2. Reply to the toot
+ a. Click on the reply button of the mentioning toot
+ b. Select the reply template for the answer of the toot
+
+Expected behaviour:
+ - after clicking on the button you see a new page, offering you to answer the toot
+ - the reply template gets correctly inserted into the field
+ - the reply is correctly being sent
 
 
-# Sort and filter of toot timelines
+## TC15: Sort the toot timelines
+**Preconditions**
+- you are registered and signed in on the mastodon instance
 
+**Steps
+1. Profile Timeline
+ a. Navigate to the Profile Timeline
+
+Expected behaviour:
+ - all related toots are shown
+ - a page header with the profile information is being displayed
+
+2. Sort the toots
+ a. Go through all sort options
+ b. Verify for each options, that the toots got sorted correctly
+
+Expected behaviour:
+ - as stated in step 2b.
+
+## TC16: Filter the toot timelines
+**Preconditions**
+- you are registered and signed in on the mastodon instance
+
+**Steps
+1. Profile Timeline
+ a. Navigate to the Profile Timeline
+
+Expected behaviour:
+ - all related toots are shown
+ - a page header with the profile information is being displayed
+
+2. Sort the toots
+ a. Go through all filter options
+ b. Verify for each options, that the toots got sorted correctly
+
+Expected behaviour:
+ - as stated in step 2b.
